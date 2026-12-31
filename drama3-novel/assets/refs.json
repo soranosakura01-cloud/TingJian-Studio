@@ -1,0 +1,66 @@
+[
+  {
+    "text": "<|speaker:0|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/6.wav"
+  },
+  {
+    "text": "<|speaker:1|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/12.wav"
+  },
+  {
+    "text": "<|speaker:2|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/0.wav"
+  },
+  {
+    "text": "<|speaker:3|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/14.wav"
+  },
+  {
+    "text": "<|speaker:4|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/7.wav"
+  },
+  {
+    "text": "<|speaker:5|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/18.wav"
+  },
+  {
+    "text": "<|speaker:6|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/5.wav"
+  },
+  {
+    "text": "<|speaker:7|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/17.wav"
+  },
+  {
+    "text": "<|speaker:8|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/10.wav"
+  },
+  {
+    "text": "<|speaker:9|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/23.wav"
+  },
+  {
+    "text": "<|speaker:10|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/29.wav"
+  },
+  {
+    "text": "<|speaker:11|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/22.wav"
+  },
+  {
+    "text": "<|speaker:12|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/28.wav"
+  },
+  {
+    "text": "<|speaker:13|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/20.wav"
+  },
+  {
+    "text": "<|speaker:14|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/3.wav"
+  },
+  {
+    "text": "<|speaker:15|> 晚风轻轻吹过窗边，街角的咖啡店亮起了灯。",
+    "audio_path": "voices/24.wav"
+  }
+]

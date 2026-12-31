@@ -1,0 +1,15 @@
+<|speaker:0|>周末的清晨，四代人聚在院子里，准备一起去河边放风筝。
+<|speaker:0|>八岁的小男孩小杰兴奋地说：
+<|speaker:1|>[laughing]妈妈，我要放那只红色的风筝！
+<|speaker:0|>三十五岁的母亲林雪笑着回答：
+<|speaker:2|>[laughing]好，你先把手里的牛奶喝完。
+<|speaker:0|>六岁的小女孩朵朵小声问：
+<|speaker:4|>[whisper]哥哥，我能和你一起玩吗？
+<|speaker:0|>十六岁的少年阿远说：
+<|speaker:3|>当然能，我帮你把线系好。
+<|speaker:0|>四十岁的父亲周明招呼大家：
+<|speaker:5|>带上水壶，咱们出发吧。
+<|speaker:0|>七十二岁的爷爷老周笑着说：
+<|speaker:7|>[laughing]别急，我还没戴帽子呢。
+<|speaker:0|>小杰跑回来喊道：
+<|speaker:1|>[laughing]爷爷，我帮你拿来了！
